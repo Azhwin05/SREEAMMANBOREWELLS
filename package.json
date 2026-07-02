@@ -1,0 +1,13 @@
+{
+  "name": "sree-amman-borewells-website",
+  "version": "1.0.0",
+  "description": "Premium corporate website for Sree Amman Borewells - borewell drilling across Chennai, Tambaram-Chengalpattu corridor and Tamil Nadu.",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node serve.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}
